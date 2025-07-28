@@ -1,0 +1,14 @@
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\bin\Debug\net8.0\Assignment-C-Sharp-Adv01.exe
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\bin\Debug\net8.0\Assignment-C-Sharp-Adv01.deps.json
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\bin\Debug\net8.0\Assignment-C-Sharp-Adv01.runtimeconfig.json
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\bin\Debug\net8.0\Assignment-C-Sharp-Adv01.dll
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\bin\Debug\net8.0\Assignment-C-Sharp-Adv01.pdb
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\Assignment-C-Sharp-Adv01.GeneratedMSBuildEditorConfig.editorconfig
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\Assignment-C-Sharp-Adv01.AssemblyInfoInputs.cache
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\Assignment-C-Sharp-Adv01.AssemblyInfo.cs
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\Assignment-C-Sharp-Adv01.csproj.CoreCompileInputs.cache
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\Assignment-C-Sharp-Adv01.dll
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\refint\Assignment-C-Sharp-Adv01.dll
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\Assignment-C-Sharp-Adv01.pdb
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\Assignment-C-Sharp-Adv01.genruntimeconfig.cache
+D:\route course\backend\C#\Assignment-C-Sharp-Adv01\Assignment-C-Sharp-Adv01\obj\Debug\net8.0\ref\Assignment-C-Sharp-Adv01.dll
