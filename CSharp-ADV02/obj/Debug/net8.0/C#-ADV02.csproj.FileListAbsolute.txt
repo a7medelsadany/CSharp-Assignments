@@ -1,0 +1,14 @@
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\bin\Debug\net8.0\C#-ADV02.exe
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\bin\Debug\net8.0\C#-ADV02.deps.json
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\bin\Debug\net8.0\C#-ADV02.runtimeconfig.json
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\bin\Debug\net8.0\C#-ADV02.dll
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\bin\Debug\net8.0\C#-ADV02.pdb
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\C#-ADV02.GeneratedMSBuildEditorConfig.editorconfig
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\C#-ADV02.AssemblyInfoInputs.cache
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\C#-ADV02.AssemblyInfo.cs
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\C#-ADV02.csproj.CoreCompileInputs.cache
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\C#-ADV02.dll
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\refint\C#-ADV02.dll
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\C#-ADV02.pdb
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\C#-ADV02.genruntimeconfig.cache
+D:\route course\backend\C#\C#-ADV02\C#-ADV02\obj\Debug\net8.0\ref\C#-ADV02.dll
