@@ -1,0 +1,14 @@
+D:\route course\backend\C#\LLinq\LLinq\bin\Debug\net8.0\AssLinq01.exe
+D:\route course\backend\C#\LLinq\LLinq\bin\Debug\net8.0\AssLinq01.deps.json
+D:\route course\backend\C#\LLinq\LLinq\bin\Debug\net8.0\AssLinq01.runtimeconfig.json
+D:\route course\backend\C#\LLinq\LLinq\bin\Debug\net8.0\AssLinq01.dll
+D:\route course\backend\C#\LLinq\LLinq\bin\Debug\net8.0\AssLinq01.pdb
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\AssLinq01.GeneratedMSBuildEditorConfig.editorconfig
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\AssLinq01.AssemblyInfoInputs.cache
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\AssLinq01.AssemblyInfo.cs
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\AssLinq01.csproj.CoreCompileInputs.cache
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\AssLinq01.dll
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\refint\AssLinq01.dll
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\AssLinq01.pdb
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\AssLinq01.genruntimeconfig.cache
+D:\route course\backend\C#\LLinq\LLinq\obj\Debug\net8.0\ref\AssLinq01.dll
