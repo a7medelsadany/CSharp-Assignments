@@ -1,0 +1,55 @@
+[
+    {
+        "Name": "Sama",
+        "Age": 29,
+        "EmailAddress": "Sama@gmail.com",
+        "Salary": 8000,
+        "PhoneNumber": "0123456789",
+        "FKDepartmentDeptId": 1
+    },
+    {
+        "Name": "Nadia",
+        "Age": 27,
+        "EmailAddress": "nadia.ali@gmail.com",
+        "Salary": 5000,
+        "PhoneNumber": "0123456789",
+        "FKDepartmentDeptId": 1
+    },
+    {
+        "Name": "Soha",
+        "Age": 20,
+        "EmailAddress": "soha.mohamed@gmail.com",
+        "Salary": 3000,
+        "PhoneNumber": "0123456789",
+
+        "FKDepartmentDeptId": 2
+    },
+    {
+        "Name": "Mazen",
+        "Age": 25,
+        "EmailAddress": "mazen@gmail.com",
+        "Salary": 8000,
+        "PhoneNumber": "0123456789",
+
+        "FKDepartmentDeptId": 1
+    },
+    {
+        "Name": "Sameh",
+        "Age": 30,
+        "EmailAddress": "sameh@gmail.com",
+        "Salary": 9000,
+        "PhoneNumber": "0123456789",
+
+        "FKDepartmentDeptId": 2
+    },
+    {
+        "Name": "Pola",
+        "Age": 30,
+        "EmailAddress": "pola@gmail.com",
+        "Salary": 5000,
+        "PhoneNumber": "0123456789",
+
+        "FKDepartmentDeptId": 3
+
+    }
+]
